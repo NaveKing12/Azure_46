@@ -1,0 +1,15 @@
+{
+	"name": "naveenadfv2033",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1b5f4e43-4aa2-4749-ba17-b7db2403a4d1",
+		"tenantId": "8e90e43e-d59c-432b-b0b5-80314490943d"
+	}
+}

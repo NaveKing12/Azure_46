@@ -1,0 +1,17 @@
+{
+	"name": "LS_ASDB_Sink",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "naveensqlservers.database.windows.net",
+			"database": "naveensqldb",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "NaveenArkadu",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDhEMDUwNDBDLURFQUYtNDU4OC1CNTBELUIzQTIxNDlEOENEOF8yOTlhYjU4OS0xMzNmLTQ3ZjYtYmM3MS05MTU4YzllNGFjNTAiDQp9"
+		}
+	}
+}
